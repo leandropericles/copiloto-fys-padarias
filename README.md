@@ -190,7 +190,7 @@ Este copiloto é a camada operacional de uma estratégia mais ampla de **Revenue
 
 ## 🛠️ Stack e Ferramentas
 
-- **Modelo de linguagem:** Claude (Anthropic) via Google AI Studio
+- **Modelo de linguagem:** Claude (Anthropic)
 - **Framework de instrução:** FAII v2.0 (Leandro Péricles Fabrício / Edifício Consulting)
 - **Plataforma B2B de referência:** HeiShop (Heineken Brasil)
 - **Formato de entrega:** Repositório GitHub com arquivos Markdown estruturados
